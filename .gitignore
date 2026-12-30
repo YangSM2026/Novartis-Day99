@@ -1,0 +1,47 @@
+# Local competition inputs and generated predictions
+data/
+input/
+novartis-breastcancer/
+train/
+test/
+output/
+outputs/
+predictions/
+*.csv
+*.csv.*
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.*
+*.7z
+
+# Credentials
+.kaggle/
+kaggle.json
+access_token
+.env
+.env.*
+*.pem
+*.key
+
+# Models, runs and caches
+catboost_info/
+artifacts/
+models/
+*.cbm
+*.model
+*.joblib
+*.pkl
+*.pt
+*.log
+*.executed.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
